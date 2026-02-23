@@ -8,3 +8,12 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+.letter {
+  display: inline-block;
+  padding: 20px;
+  margin: 1%;
+  background-color: rgb(29, 92, 132);
+  border-radius: 5%;
+  border: 2px solid rgb(24, 24, 64);
+  color: white;
+}
